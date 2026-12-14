@@ -1,0 +1,17 @@
+spring:
+  cloud:
+    config:
+      enabled: false
+  mongodb:
+    uri: mongodb://localhost:27017/db_payment_test_clean
+    auto-index-creation: true
+
+eureka:
+  client:
+    enabled: false
+
+sunbaby:
+  gcs:
+    enabled: false
+    bucket: sunbaby-sms-storage-test
+    signed-url-ttl-minutes: 10
